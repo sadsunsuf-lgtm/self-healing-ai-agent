@@ -1,8 +1,6 @@
-streamlit
-langchain
-langchain-community
-langchain-groq
-langgraph
-duckduckgo-search
-python-dotenv
-ddgs
+streamlit>=1.50,<2
+langgraph>=1.0,<2
+langchain-groq>=1.1,<2
+ddgs>=9.6,<10
+requests>=2.32
+python-dotenv>=1.0
